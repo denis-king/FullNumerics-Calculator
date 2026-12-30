@@ -9,7 +9,8 @@ This repository holds the downloads only.
 
 The files are on the [Releases](https://github.com/denis-king/FullNumerics-Calculator/releases) page. This is a preview.
 
-**Windows 10 or 11, 64-bit.** Unpack the zip into any folder and start `FullNumerics.Calculator.exe`. There is nothing to install.
+**Windows 10 or 11, 64-bit.** Download the `setup.exe` and start it. It installs for the current user, without administrator rights.
+To do without an installation, unpack the zip into any folder and start `FullNumerics.Calculator.exe`.
 The app is not signed yet, so Windows may warn about an unknown publisher: *More info*, then *Run anyway*.
 
 **Android 7 or later, 64-bit ARM.** Download the APK on the phone and open it. Android asks to allow installs from your browser, as the app is not from a store.
